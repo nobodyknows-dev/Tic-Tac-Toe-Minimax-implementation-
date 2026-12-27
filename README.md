@@ -2,15 +2,15 @@ A Terminal Based Tic Tac Toe
 
 Enter numbers that match to the position.
 
- 1 | 2 | 3
+ 1  |  2  | 3
  
----+---+---
+----+-----+---
 
- 4 | 5 | 6
+ 4  |  5  | 6
  
----+---+---
+----+-----+---
 
- 7 | 8 | 9
+ 7  |  8  | 9
 
  The AI would play shortly after.
  
